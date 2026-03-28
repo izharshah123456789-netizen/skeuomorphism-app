@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skeuomorphism UI</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Trebuchet+MS&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="desktop">
+
+    <!-- Notepad Widget -->
+    <div class="notepad card">
+      <div class="notepad-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="card-title">Notepad</span>
+      </div>
+      <div class="notepad-lines">
+        <textarea placeholder="Write something..."></textarea>
+      </div>
+    </div>
+
+    <!-- Clock Widget -->
+    <div class="clock card">
+      <div class="clock-face">
+        <div class="clock-center"></div>
+        <div class="hand hour" id="hour"></div>
+        <div class="hand minute" id="minute"></div>
+        <div class="hand second" id="second"></div>
+        <div class="tick" style="--deg:0deg"></div>
+        <div class="tick" style="--deg:30deg"></div>
+        <div class="tick" style="--deg:60deg"></div>
+        <div class="tick" style="--deg:90deg"></div>
+        <div class="tick" style="--deg:120deg"></div>
+        <div class="tick" style="--deg:150deg"></div>
+        <div class="tick" style="--deg:180deg"></div>
+        <div class="tick" style="--deg:210deg"></div>
+        <div class="tick" style="--deg:240deg"></div>
+        <div class="tick" style="--deg:270deg"></div>
+        <div class="tick" style="--deg:300deg"></div>
+        <div class="tick" style="--deg:330deg"></div>
+      </div>
+      <p class="clock-label" id="digital-time">00:00:00</p>
+    </div>
+
+    <!-- Button Panel -->
+    <div class="buttons card">
+      <div class="notepad-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="card-title">Controls</span>
+      </div>
+      <div class="btn-group">
+        <button class="skeu-btn primary">Play</button>
+        <button class="skeu-btn danger">Stop</button>
+        <button class="skeu-btn">Pause</button>
+      </div>
+      <div class="toggle-row">
+        <span>Dark Mode</span>
+        <label class="toggle">
+          <input type="checkbox" id="dark-toggle"/>
+          <span class="slider-knob"></span>
+        </label>
+      </div>
+      <div class="toggle-row">
+        <span>Notifications</span>
+        <label class="toggle">
+          <input type="checkbox" checked/>
+          <span class="slider-knob"></span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Folder Card -->
+    <div class="folder card">
+      <div class="notepad-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="card-title">My Files</span>
+      </div>
+      <ul class="file-list">
+        <li>📄 resume.pdf</li>
+        <li>🖼️ photo.png</li>
+        <li>📁 Projects/</li>
+        <li>📝 notes.txt</li>
+        <li>🎵 song.mp3</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
